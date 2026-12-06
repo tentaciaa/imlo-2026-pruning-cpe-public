@@ -1,0 +1,954 @@
+{
+  "version": 1,
+  "git_head": "eef2c7588894106cd395e03a77475d34c8d00022",
+  "baseline_git_status_excluding_stage52": [
+    " M cpe/README.md",
+    " M cpe/__init__.py",
+    " M cpe/metrics.py",
+    " M cpe/workflow.py",
+    " M tests/test_cpe_workflow.py",
+    "?? research/cpe_stage5_1_20261205/",
+    "?? tests/test_cpe_metric_selection.py"
+  ],
+  "pairs": [
+    {
+      "seed": 511,
+      "step": 59,
+      "checkpoint": "research/original_method/targeted_controls_20261203/controls/seed511/fixed/checkpoint_59.pt",
+      "checkpoint_sha256": "a1f91b240a7e86a61e86bb5854686849e5b28484077cbf858d836e413497539c",
+      "candidates": {
+        "A": {
+          "id": "iwildcam:2.0:train:182598",
+          "pool_index": 4724,
+          "sequence_id": "3042",
+          "loss": 2.8873469829559326,
+          "observation_step": 11
+        },
+        "B": {
+          "id": "iwildcam:2.0:train:69914",
+          "pool_index": 3997,
+          "sequence_id": "23116",
+          "loss": 1.9803637266159058,
+          "observation_step": 50
+        }
+      },
+      "branch_order": [
+        "full",
+        "omit_A",
+        "omit_B"
+      ],
+      "selected": "B",
+      "decision": "S4D01",
+      "panel": "later_6",
+      "source_allocation": "research/cpe_stage4_20261204/panel_allocation.json",
+      "historical_raw": "research/cpe_stage4_20261204/raw/S4D01.json",
+      "allocation_row_sha256": "722854d6042a82fd121cf4b34ac0e2730e23dad5d8d349becd0ae3b412441b40",
+      "pair": 1,
+      "order": "FR"
+    },
+    {
+      "seed": 512,
+      "step": 118,
+      "checkpoint": "research/original_method/targeted_controls_20261203/controls/seed512/fixed/checkpoint_118.pt",
+      "checkpoint_sha256": "66b15a331c2ac7834d586a25e1f9b703a231db4aac83e771418f631adaaaacc3",
+      "candidates": {
+        "A": {
+          "id": "iwildcam:2.0:train:171446",
+          "pool_index": 9163,
+          "sequence_id": "27021",
+          "loss": 0.2650229036808014,
+          "observation_step": 66
+        },
+        "B": {
+          "id": "iwildcam:2.0:train:131125",
+          "pool_index": 2470,
+          "sequence_id": "15146",
+          "loss": 3.4806437492370605,
+          "observation_step": 66
+        }
+      },
+      "branch_order": [
+        "omit_B",
+        "omit_A",
+        "full"
+      ],
+      "selected": "A",
+      "decision": "D06",
+      "panel": "original_18",
+      "source_allocation": "research/original_method/ayni_karar_20261203/allocation.json",
+      "historical_raw": "research/original_method/ayni_karar_20261203/raw/D06.json",
+      "allocation_row_sha256": "467f585cd5a9ae5f76e3c8d8dd277cad5764d1bdc695b818bd4298e692f1e0e8",
+      "pair": 2,
+      "order": "RF"
+    },
+    {
+      "seed": 511,
+      "step": 177,
+      "checkpoint": "research/original_method/targeted_controls_20261203/controls/seed511/fixed/checkpoint_177.pt",
+      "checkpoint_sha256": "0a9f1c54a573c797a5c8e1d3e666be1bb37c6fa71fbd9c177d9771aa65653746",
+      "candidates": {
+        "A": {
+          "id": "iwildcam:2.0:train:75330",
+          "pool_index": 9457,
+          "sequence_id": "27336",
+          "loss": 4.742607593536377,
+          "observation_step": 146
+        },
+        "B": {
+          "id": "iwildcam:2.0:train:62376",
+          "pool_index": 2189,
+          "sequence_id": "10429",
+          "loss": 5.2689056396484375,
+          "observation_step": 144
+        }
+      },
+      "branch_order": [
+        "omit_B",
+        "full",
+        "omit_A"
+      ],
+      "selected": "A",
+      "decision": "D05",
+      "panel": "original_18",
+      "source_allocation": "research/original_method/ayni_karar_20261203/allocation.json",
+      "historical_raw": "research/original_method/ayni_karar_20261203/raw/D05.json",
+      "allocation_row_sha256": "19108e89091b03205e1788dc3007d42e3d13d42956da82fd84afaf77a3326d71",
+      "pair": 3,
+      "order": "FR"
+    },
+    {
+      "seed": 512,
+      "step": 59,
+      "checkpoint": "research/original_method/targeted_controls_20261203/controls/seed512/fixed/checkpoint_59.pt",
+      "checkpoint_sha256": "1693b998d00234c305e0b84dd2fe874c9ffe0a77c5eb1215dc750de9d08c267a",
+      "candidates": {
+        "A": {
+          "id": "iwildcam:2.0:train:124398",
+          "pool_index": 3144,
+          "sequence_id": "24325",
+          "loss": 1.515066146850586,
+          "observation_step": 27
+        },
+        "B": {
+          "id": "iwildcam:2.0:train:175801",
+          "pool_index": 2548,
+          "sequence_id": "1685",
+          "loss": 8.78763198852539,
+          "observation_step": 2
+        }
+      },
+      "branch_order": [
+        "omit_A",
+        "omit_B",
+        "full"
+      ],
+      "selected": "A",
+      "decision": "D04",
+      "panel": "original_18",
+      "source_allocation": "research/original_method/ayni_karar_20261203/allocation.json",
+      "historical_raw": "research/original_method/ayni_karar_20261203/raw/D04.json",
+      "allocation_row_sha256": "967ff63b9fa125973177aff9ceddfd41fd02bc3c14f48542a18f52e335fb6f61",
+      "pair": 4,
+      "order": "RF"
+    },
+    {
+      "seed": 511,
+      "step": 118,
+      "checkpoint": "research/original_method/targeted_controls_20261203/controls/seed511/fixed/checkpoint_118.pt",
+      "checkpoint_sha256": "9d4a3794e04b52df5057db5791457d3e31171a67ba5abf7d5a1889c21f2b09df",
+      "candidates": {
+        "A": {
+          "id": "iwildcam:2.0:train:97260",
+          "pool_index": 410,
+          "sequence_id": "1394",
+          "loss": 2.3413538932800293,
+          "observation_step": 85
+        },
+        "B": {
+          "id": "iwildcam:2.0:train:93234",
+          "pool_index": 5007,
+          "sequence_id": "35784",
+          "loss": 0.46806472539901733,
+          "observation_step": 108
+        }
+      },
+      "branch_order": [
+        "omit_A",
+        "full",
+        "omit_B"
+      ],
+      "selected": "B",
+      "decision": "S4D03",
+      "panel": "later_6",
+      "source_allocation": "research/cpe_stage4_20261204/panel_allocation.json",
+      "historical_raw": "research/cpe_stage4_20261204/raw/S4D03.json",
+      "allocation_row_sha256": "63d0bcda848ebc9c1a0ed04dd4b5a9483d2eaea1db6b2fa39fef25a0ab33b69b",
+      "pair": 5,
+      "order": "FR"
+    },
+    {
+      "seed": 512,
+      "step": 177,
+      "checkpoint": "research/original_method/targeted_controls_20261203/controls/seed512/fixed/checkpoint_177.pt",
+      "checkpoint_sha256": "0c8bbe7331fcc602ce019314323f95e8b02a1e9dd588890c847e9a2dcc898015",
+      "candidates": {
+        "A": {
+          "id": "iwildcam:2.0:train:64061",
+          "pool_index": 1704,
+          "sequence_id": "3495",
+          "loss": 2.127052068710327,
+          "observation_step": 176
+        },
+        "B": {
+          "id": "iwildcam:2.0:train:164871",
+          "pool_index": 3535,
+          "sequence_id": "18245",
+          "loss": 0.24164746701717377,
+          "observation_step": 126
+        }
+      },
+      "branch_order": [
+        "full",
+        "omit_B",
+        "omit_A"
+      ],
+      "selected": "B",
+      "decision": "D02",
+      "panel": "original_18",
+      "source_allocation": "research/original_method/ayni_karar_20261203/allocation.json",
+      "historical_raw": "research/original_method/ayni_karar_20261203/raw/D02.json",
+      "allocation_row_sha256": "cc1739a11ed2f8e5e519b56353633f980cdb9c438779f8a2a83e50a47d410e33",
+      "pair": 6,
+      "order": "RF"
+    },
+    {
+      "seed": 511,
+      "step": 59,
+      "checkpoint": "research/original_method/targeted_controls_20261203/controls/seed511/fixed/checkpoint_59.pt",
+      "checkpoint_sha256": "a1f91b240a7e86a61e86bb5854686849e5b28484077cbf858d836e413497539c",
+      "candidates": {
+        "A": {
+          "id": "iwildcam:2.0:train:79386",
+          "pool_index": 381,
+          "sequence_id": "24275",
+          "loss": 5.769054889678955,
+          "observation_step": 26
+        },
+        "B": {
+          "id": "iwildcam:2.0:train:77336",
+          "pool_index": 9758,
+          "sequence_id": "11098",
+          "loss": 1.279742956161499,
+          "observation_step": 58
+        }
+      },
+      "branch_order": [
+        "full",
+        "omit_A",
+        "omit_B"
+      ],
+      "selected": "B",
+      "decision": "D01",
+      "panel": "original_18",
+      "source_allocation": "research/original_method/ayni_karar_20261203/allocation.json",
+      "historical_raw": "research/original_method/ayni_karar_20261203/raw/D01.json",
+      "allocation_row_sha256": "ecf08bebf39964befac366c11d2e3ceb2b83c6415d41dff2e985648fb8cbcdf9",
+      "pair": 7,
+      "order": "RF"
+    },
+    {
+      "seed": 512,
+      "step": 118,
+      "checkpoint": "research/original_method/targeted_controls_20261203/controls/seed512/fixed/checkpoint_118.pt",
+      "checkpoint_sha256": "66b15a331c2ac7834d586a25e1f9b703a231db4aac83e771418f631adaaaacc3",
+      "candidates": {
+        "A": {
+          "id": "iwildcam:2.0:train:63169",
+          "pool_index": 656,
+          "sequence_id": "14534",
+          "loss": 3.864680528640747,
+          "observation_step": 99
+        },
+        "B": {
+          "id": "iwildcam:2.0:train:132390",
+          "pool_index": 1040,
+          "sequence_id": "27384",
+          "loss": 0.3095051050186157,
+          "observation_step": 66
+        }
+      },
+      "branch_order": [
+        "omit_B",
+        "omit_A",
+        "full"
+      ],
+      "selected": "B",
+      "decision": "S4D06",
+      "panel": "later_6",
+      "source_allocation": "research/cpe_stage4_20261204/panel_allocation.json",
+      "historical_raw": "research/cpe_stage4_20261204/raw/S4D06.json",
+      "allocation_row_sha256": "bed0f67d8b5a7b6034391f4121a61cc846bc6c905810e79e4786e5593f104c38",
+      "pair": 8,
+      "order": "FR"
+    },
+    {
+      "seed": 511,
+      "step": 177,
+      "checkpoint": "research/original_method/targeted_controls_20261203/controls/seed511/fixed/checkpoint_177.pt",
+      "checkpoint_sha256": "0a9f1c54a573c797a5c8e1d3e666be1bb37c6fa71fbd9c177d9771aa65653746",
+      "candidates": {
+        "A": {
+          "id": "iwildcam:2.0:train:99203",
+          "pool_index": 8019,
+          "sequence_id": "33855",
+          "loss": 7.389075756072998,
+          "observation_step": 170
+        },
+        "B": {
+          "id": "iwildcam:2.0:train:124507",
+          "pool_index": 4719,
+          "sequence_id": "28323",
+          "loss": 0.4689483046531677,
+          "observation_step": 167
+        }
+      },
+      "branch_order": [
+        "omit_B",
+        "omit_A",
+        "full"
+      ],
+      "selected": "B",
+      "decision": "D11",
+      "panel": "original_18",
+      "source_allocation": "research/original_method/ayni_karar_20261203/allocation.json",
+      "historical_raw": "research/original_method/ayni_karar_20261203/raw/D11.json",
+      "allocation_row_sha256": "dc83c4e9d5afbcb97cc84882137bd898f023bf9fb4199b5e75eb7f23dbeba066",
+      "pair": 9,
+      "order": "RF"
+    },
+    {
+      "seed": 512,
+      "step": 59,
+      "checkpoint": "research/original_method/targeted_controls_20261203/controls/seed512/fixed/checkpoint_59.pt",
+      "checkpoint_sha256": "1693b998d00234c305e0b84dd2fe874c9ffe0a77c5eb1215dc750de9d08c267a",
+      "candidates": {
+        "A": {
+          "id": "iwildcam:2.0:train:175138",
+          "pool_index": 7210,
+          "sequence_id": "16597",
+          "loss": 4.537590503692627,
+          "observation_step": 46
+        },
+        "B": {
+          "id": "iwildcam:2.0:train:140096",
+          "pool_index": 718,
+          "sequence_id": "32688",
+          "loss": 4.269639492034912,
+          "observation_step": 41
+        }
+      },
+      "branch_order": [
+        "omit_B",
+        "full",
+        "omit_A"
+      ],
+      "selected": "B",
+      "decision": "D10",
+      "panel": "original_18",
+      "source_allocation": "research/original_method/ayni_karar_20261203/allocation.json",
+      "historical_raw": "research/original_method/ayni_karar_20261203/raw/D10.json",
+      "allocation_row_sha256": "c195031792452ee625fa65be39e6b1fbe83294c522ba0bd357131752e2438f24",
+      "pair": 10,
+      "order": "FR"
+    },
+    {
+      "seed": 511,
+      "step": 118,
+      "checkpoint": "research/original_method/targeted_controls_20261203/controls/seed511/fixed/checkpoint_118.pt",
+      "checkpoint_sha256": "9d4a3794e04b52df5057db5791457d3e31171a67ba5abf7d5a1889c21f2b09df",
+      "candidates": {
+        "A": {
+          "id": "iwildcam:2.0:train:118350",
+          "pool_index": 5936,
+          "sequence_id": "4623",
+          "loss": 2.6856305599212646,
+          "observation_step": 104
+        },
+        "B": {
+          "id": "iwildcam:2.0:train:120422",
+          "pool_index": 4335,
+          "sequence_id": "14493",
+          "loss": 5.259669780731201,
+          "observation_step": 86
+        }
+      },
+      "branch_order": [
+        "omit_A",
+        "full",
+        "omit_B"
+      ],
+      "selected": "A",
+      "decision": "D03",
+      "panel": "original_18",
+      "source_allocation": "research/original_method/ayni_karar_20261203/allocation.json",
+      "historical_raw": "research/original_method/ayni_karar_20261203/raw/D03.json",
+      "allocation_row_sha256": "9e1a19b5a1eebd02943f648ff55c274d0ddbc3a772d7842ea0c50958bf8c53b5",
+      "pair": 11,
+      "order": "RF"
+    },
+    {
+      "seed": 512,
+      "step": 177,
+      "checkpoint": "research/original_method/targeted_controls_20261203/controls/seed512/fixed/checkpoint_177.pt",
+      "checkpoint_sha256": "0c8bbe7331fcc602ce019314323f95e8b02a1e9dd588890c847e9a2dcc898015",
+      "candidates": {
+        "A": {
+          "id": "iwildcam:2.0:train:125116",
+          "pool_index": 936,
+          "sequence_id": "6480",
+          "loss": 4.491687297821045,
+          "observation_step": 149
+        },
+        "B": {
+          "id": "iwildcam:2.0:train:132126",
+          "pool_index": 5084,
+          "sequence_id": "25251",
+          "loss": 0.15731298923492432,
+          "observation_step": 139
+        }
+      },
+      "branch_order": [
+        "full",
+        "omit_B",
+        "omit_A"
+      ],
+      "selected": "B",
+      "decision": "S4D02",
+      "panel": "later_6",
+      "source_allocation": "research/cpe_stage4_20261204/panel_allocation.json",
+      "historical_raw": "research/cpe_stage4_20261204/raw/S4D02.json",
+      "allocation_row_sha256": "90ba46a5775a6003074d1e0cdea435228e38e167c0c3ffdef4e602c80e39ff62",
+      "pair": 12,
+      "order": "FR"
+    },
+    {
+      "seed": 511,
+      "step": 59,
+      "checkpoint": "research/original_method/targeted_controls_20261203/controls/seed511/fixed/checkpoint_59.pt",
+      "checkpoint_sha256": "a1f91b240a7e86a61e86bb5854686849e5b28484077cbf858d836e413497539c",
+      "candidates": {
+        "A": {
+          "id": "iwildcam:2.0:train:112455",
+          "pool_index": 6292,
+          "sequence_id": "21597",
+          "loss": 0.49225181341171265,
+          "observation_step": 7
+        },
+        "B": {
+          "id": "iwildcam:2.0:train:62885",
+          "pool_index": 2207,
+          "sequence_id": "12797",
+          "loss": 5.153547286987305,
+          "observation_step": 8
+        }
+      },
+      "branch_order": [
+        "full",
+        "omit_B",
+        "omit_A"
+      ],
+      "selected": "A",
+      "decision": "D07",
+      "panel": "original_18",
+      "source_allocation": "research/original_method/ayni_karar_20261203/allocation.json",
+      "historical_raw": "research/original_method/ayni_karar_20261203/raw/D07.json",
+      "allocation_row_sha256": "e64ea470e12b9e52c779a14661792a6af1c514486aa3341111e74321e37a9aa4",
+      "pair": 13,
+      "order": "FR"
+    },
+    {
+      "seed": 512,
+      "step": 118,
+      "checkpoint": "research/original_method/targeted_controls_20261203/controls/seed512/fixed/checkpoint_118.pt",
+      "checkpoint_sha256": "66b15a331c2ac7834d586a25e1f9b703a231db4aac83e771418f631adaaaacc3",
+      "candidates": {
+        "A": {
+          "id": "iwildcam:2.0:train:74178",
+          "pool_index": 236,
+          "sequence_id": "19241",
+          "loss": 1.5150665044784546,
+          "observation_step": 68
+        },
+        "B": {
+          "id": "iwildcam:2.0:train:95650",
+          "pool_index": 914,
+          "sequence_id": "5637",
+          "loss": 3.8522074222564697,
+          "observation_step": 61
+        }
+      },
+      "branch_order": [
+        "full",
+        "omit_A",
+        "omit_B"
+      ],
+      "selected": "A",
+      "decision": "D12",
+      "panel": "original_18",
+      "source_allocation": "research/original_method/ayni_karar_20261203/allocation.json",
+      "historical_raw": "research/original_method/ayni_karar_20261203/raw/D12.json",
+      "allocation_row_sha256": "f3aa87bd2a09657823846654e58d3a0b88c0ecc91c56a678a3a5519a64465a46",
+      "pair": 14,
+      "order": "RF"
+    },
+    {
+      "seed": 511,
+      "step": 177,
+      "checkpoint": "research/original_method/targeted_controls_20261203/controls/seed511/fixed/checkpoint_177.pt",
+      "checkpoint_sha256": "0a9f1c54a573c797a5c8e1d3e666be1bb37c6fa71fbd9c177d9771aa65653746",
+      "candidates": {
+        "A": {
+          "id": "iwildcam:2.0:train:61460",
+          "pool_index": 5592,
+          "sequence_id": "15570",
+          "loss": 3.622208595275879,
+          "observation_step": 165
+        },
+        "B": {
+          "id": "iwildcam:2.0:train:81065",
+          "pool_index": 4427,
+          "sequence_id": "28268",
+          "loss": 0.7872970104217529,
+          "observation_step": 152
+        }
+      },
+      "branch_order": [
+        "omit_B",
+        "full",
+        "omit_A"
+      ],
+      "selected": "B",
+      "decision": "S4D05",
+      "panel": "later_6",
+      "source_allocation": "research/cpe_stage4_20261204/panel_allocation.json",
+      "historical_raw": "research/cpe_stage4_20261204/raw/S4D05.json",
+      "allocation_row_sha256": "a942b033a4773d9c0dda263d76ffc75a0e6775539a78ed667af9c1cd86f1bb3e",
+      "pair": 15,
+      "order": "FR"
+    },
+    {
+      "seed": 512,
+      "step": 59,
+      "checkpoint": "research/original_method/targeted_controls_20261203/controls/seed512/fixed/checkpoint_59.pt",
+      "checkpoint_sha256": "1693b998d00234c305e0b84dd2fe874c9ffe0a77c5eb1215dc750de9d08c267a",
+      "candidates": {
+        "A": {
+          "id": "iwildcam:2.0:train:81485",
+          "pool_index": 2431,
+          "sequence_id": "8680",
+          "loss": 5.792606830596924,
+          "observation_step": 3
+        },
+        "B": {
+          "id": "iwildcam:2.0:train:143682",
+          "pool_index": 9117,
+          "sequence_id": "29559",
+          "loss": 1.0279144048690796,
+          "observation_step": 52
+        }
+      },
+      "branch_order": [
+        "omit_B",
+        "omit_A",
+        "full"
+      ],
+      "selected": "B",
+      "decision": "D16",
+      "panel": "original_18",
+      "source_allocation": "research/original_method/ayni_karar_20261203/allocation.json",
+      "historical_raw": "research/original_method/ayni_karar_20261203/raw/D16.json",
+      "allocation_row_sha256": "05166d11dff266582710d8993fee7ff607363cf5ebb47dfdcbbee10532fbd3fe",
+      "pair": 16,
+      "order": "RF"
+    },
+    {
+      "seed": 511,
+      "step": 118,
+      "checkpoint": "research/original_method/targeted_controls_20261203/controls/seed511/fixed/checkpoint_118.pt",
+      "checkpoint_sha256": "9d4a3794e04b52df5057db5791457d3e31171a67ba5abf7d5a1889c21f2b09df",
+      "candidates": {
+        "A": {
+          "id": "iwildcam:2.0:train:110677",
+          "pool_index": 6858,
+          "sequence_id": "10803",
+          "loss": 4.764606475830078,
+          "observation_step": 62
+        },
+        "B": {
+          "id": "iwildcam:2.0:train:82416",
+          "pool_index": 4693,
+          "sequence_id": "8815",
+          "loss": 2.6952290534973145,
+          "observation_step": 86
+        }
+      },
+      "branch_order": [
+        "omit_A",
+        "omit_B",
+        "full"
+      ],
+      "selected": "B",
+      "decision": "D09",
+      "panel": "original_18",
+      "source_allocation": "research/original_method/ayni_karar_20261203/allocation.json",
+      "historical_raw": "research/original_method/ayni_karar_20261203/raw/D09.json",
+      "allocation_row_sha256": "8bddd479e010098dc6479f90349e652132afbb6eda1da02ec97291c4aacc1bb5",
+      "pair": 17,
+      "order": "FR"
+    },
+    {
+      "seed": 512,
+      "step": 177,
+      "checkpoint": "research/original_method/targeted_controls_20261203/controls/seed512/fixed/checkpoint_177.pt",
+      "checkpoint_sha256": "0c8bbe7331fcc602ce019314323f95e8b02a1e9dd588890c847e9a2dcc898015",
+      "candidates": {
+        "A": {
+          "id": "iwildcam:2.0:train:125990",
+          "pool_index": 478,
+          "sequence_id": "11475",
+          "loss": 0.4427141845226288,
+          "observation_step": 137
+        },
+        "B": {
+          "id": "iwildcam:2.0:train:77303",
+          "pool_index": 3336,
+          "sequence_id": "10423",
+          "loss": 0.27975648641586304,
+          "observation_step": 160
+        }
+      },
+      "branch_order": [
+        "omit_A",
+        "full",
+        "omit_B"
+      ],
+      "selected": "B",
+      "decision": "D08",
+      "panel": "original_18",
+      "source_allocation": "research/original_method/ayni_karar_20261203/allocation.json",
+      "historical_raw": "research/original_method/ayni_karar_20261203/raw/D08.json",
+      "allocation_row_sha256": "2d0966ee5919594edac47ce19656449525d15d93dee7554dc27d5b7b4ef965e0",
+      "pair": 18,
+      "order": "RF"
+    },
+    {
+      "seed": 511,
+      "step": 59,
+      "checkpoint": "research/original_method/targeted_controls_20261203/controls/seed511/fixed/checkpoint_59.pt",
+      "checkpoint_sha256": "a1f91b240a7e86a61e86bb5854686849e5b28484077cbf858d836e413497539c",
+      "candidates": {
+        "A": {
+          "id": "iwildcam:2.0:train:179669",
+          "pool_index": 1008,
+          "sequence_id": "29049",
+          "loss": 7.778234958648682,
+          "observation_step": 8
+        },
+        "B": {
+          "id": "iwildcam:2.0:train:103804",
+          "pool_index": 8232,
+          "sequence_id": "7939",
+          "loss": 5.513442516326904,
+          "observation_step": 5
+        }
+      },
+      "branch_order": [
+        "omit_A",
+        "full",
+        "omit_B"
+      ],
+      "selected": "B",
+      "decision": "D13",
+      "panel": "original_18",
+      "source_allocation": "research/original_method/ayni_karar_20261203/allocation.json",
+      "historical_raw": "research/original_method/ayni_karar_20261203/raw/D13.json",
+      "allocation_row_sha256": "7f1b995b140e27a867d15d46a0b6192975738df55153a3889e19e4cf37deab82",
+      "pair": 19,
+      "order": "RF"
+    },
+    {
+      "seed": 512,
+      "step": 118,
+      "checkpoint": "research/original_method/targeted_controls_20261203/controls/seed512/fixed/checkpoint_118.pt",
+      "checkpoint_sha256": "66b15a331c2ac7834d586a25e1f9b703a231db4aac83e771418f631adaaaacc3",
+      "candidates": {
+        "A": {
+          "id": "iwildcam:2.0:train:164398",
+          "pool_index": 8011,
+          "sequence_id": "13325",
+          "loss": 0.23572786152362823,
+          "observation_step": 114
+        },
+        "B": {
+          "id": "iwildcam:2.0:train:99090",
+          "pool_index": 4032,
+          "sequence_id": "26117",
+          "loss": 0.49648240208625793,
+          "observation_step": 92
+        }
+      },
+      "branch_order": [
+        "full",
+        "omit_B",
+        "omit_A"
+      ],
+      "selected": "A",
+      "decision": "D18",
+      "panel": "original_18",
+      "source_allocation": "research/original_method/ayni_karar_20261203/allocation.json",
+      "historical_raw": "research/original_method/ayni_karar_20261203/raw/D18.json",
+      "allocation_row_sha256": "aa71275b13b0a268191a27fc0138450ca5aeb6d33082bd5af143c26b7386134d",
+      "pair": 20,
+      "order": "FR"
+    },
+    {
+      "seed": 511,
+      "step": 177,
+      "checkpoint": "research/original_method/targeted_controls_20261203/controls/seed511/fixed/checkpoint_177.pt",
+      "checkpoint_sha256": "0a9f1c54a573c797a5c8e1d3e666be1bb37c6fa71fbd9c177d9771aa65653746",
+      "candidates": {
+        "A": {
+          "id": "iwildcam:2.0:train:89129",
+          "pool_index": 3875,
+          "sequence_id": "4033",
+          "loss": 2.461880683898926,
+          "observation_step": 124
+        },
+        "B": {
+          "id": "iwildcam:2.0:train:124762",
+          "pool_index": 2647,
+          "sequence_id": "18624",
+          "loss": 0.6866875290870667,
+          "observation_step": 175
+        }
+      },
+      "branch_order": [
+        "full",
+        "omit_A",
+        "omit_B"
+      ],
+      "selected": "B",
+      "decision": "D17",
+      "panel": "original_18",
+      "source_allocation": "research/original_method/ayni_karar_20261203/allocation.json",
+      "historical_raw": "research/original_method/ayni_karar_20261203/raw/D17.json",
+      "allocation_row_sha256": "66793124a192ec5def456234dd589ad50240f7610008bbebce997af00f49d51d",
+      "pair": 21,
+      "order": "RF"
+    },
+    {
+      "seed": 512,
+      "step": 59,
+      "checkpoint": "research/original_method/targeted_controls_20261203/controls/seed512/fixed/checkpoint_59.pt",
+      "checkpoint_sha256": "1693b998d00234c305e0b84dd2fe874c9ffe0a77c5eb1215dc750de9d08c267a",
+      "candidates": {
+        "A": {
+          "id": "iwildcam:2.0:train:73523",
+          "pool_index": 2973,
+          "sequence_id": "15848",
+          "loss": 4.571764945983887,
+          "observation_step": 45
+        },
+        "B": {
+          "id": "iwildcam:2.0:train:159542",
+          "pool_index": 2401,
+          "sequence_id": "6840",
+          "loss": 3.8873939514160156,
+          "observation_step": 59
+        }
+      },
+      "branch_order": [
+        "omit_A",
+        "omit_B",
+        "full"
+      ],
+      "selected": "B",
+      "decision": "S4D04",
+      "panel": "later_6",
+      "source_allocation": "research/cpe_stage4_20261204/panel_allocation.json",
+      "historical_raw": "research/cpe_stage4_20261204/raw/S4D04.json",
+      "allocation_row_sha256": "39dde33862d1c05e70eef11b8b6e0a589cb735ef190d7b132360c06affaf7bab",
+      "pair": 22,
+      "order": "FR"
+    },
+    {
+      "seed": 511,
+      "step": 118,
+      "checkpoint": "research/original_method/targeted_controls_20261203/controls/seed511/fixed/checkpoint_118.pt",
+      "checkpoint_sha256": "9d4a3794e04b52df5057db5791457d3e31171a67ba5abf7d5a1889c21f2b09df",
+      "candidates": {
+        "A": {
+          "id": "iwildcam:2.0:train:60382",
+          "pool_index": 8844,
+          "sequence_id": "2217",
+          "loss": 5.830388069152832,
+          "observation_step": 88
+        },
+        "B": {
+          "id": "iwildcam:2.0:train:184197",
+          "pool_index": 1486,
+          "sequence_id": "3242",
+          "loss": 3.1481993198394775,
+          "observation_step": 95
+        }
+      },
+      "branch_order": [
+        "omit_B",
+        "full",
+        "omit_A"
+      ],
+      "selected": "B",
+      "decision": "D15",
+      "panel": "original_18",
+      "source_allocation": "research/original_method/ayni_karar_20261203/allocation.json",
+      "historical_raw": "research/original_method/ayni_karar_20261203/raw/D15.json",
+      "allocation_row_sha256": "a87fe6cd2a2a497b481eb4867a46001fa6eff2681e1f3903727c39085ada379b",
+      "pair": 23,
+      "order": "RF"
+    },
+    {
+      "seed": 512,
+      "step": 177,
+      "checkpoint": "research/original_method/targeted_controls_20261203/controls/seed512/fixed/checkpoint_177.pt",
+      "checkpoint_sha256": "0c8bbe7331fcc602ce019314323f95e8b02a1e9dd588890c847e9a2dcc898015",
+      "candidates": {
+        "A": {
+          "id": "iwildcam:2.0:train:121362",
+          "pool_index": 1962,
+          "sequence_id": "5084",
+          "loss": 3.380697250366211,
+          "observation_step": 161
+        },
+        "B": {
+          "id": "iwildcam:2.0:train:74693",
+          "pool_index": 1280,
+          "sequence_id": "32380",
+          "loss": 0.43907055258750916,
+          "observation_step": 122
+        }
+      },
+      "branch_order": [
+        "omit_A",
+        "omit_B",
+        "full"
+      ],
+      "selected": "B",
+      "decision": "D14",
+      "panel": "original_18",
+      "source_allocation": "research/original_method/ayni_karar_20261203/allocation.json",
+      "historical_raw": "research/original_method/ayni_karar_20261203/raw/D14.json",
+      "allocation_row_sha256": "ea1a01e4423d531094d45e7b67e35790cdb51511968844d4a9aef90bc54cd29f",
+      "pair": 24,
+      "order": "FR"
+    }
+  ],
+  "horizon_decisions": [
+    "S4D01",
+    "D06",
+    "D05",
+    "D04",
+    "S4D03",
+    "D02"
+  ],
+  "horizon_order": [
+    0,
+    1
+  ],
+  "horizon_reference": 2,
+  "permutations_file": "validation_permutations.json",
+  "permutations_sha256": "3da6534f1cf3ca7947897a3358b555ce5c70b31606cad6d654b2fd0fe4bc9571",
+  "source_sha256": {
+    "research/original_method/ayni_karar_20261203/allocation.json": "057fded010a99ea706c1e8e81060b2a7ea02cff130d7db62c69b45c2ac4b6e3d",
+    "research/original_method/targeted_controls_20261203/controls/seed511/fixed/checkpoint_59.pt": "a1f91b240a7e86a61e86bb5854686849e5b28484077cbf858d836e413497539c",
+    "research/original_method/ayni_karar_20261203/raw/D01.json": "4e0632cbc03b36a9b529e6bdd384a252bc3dd12027b9c6bd0f19403ff46147d1",
+    "research/original_method/targeted_controls_20261203/controls/seed512/fixed/checkpoint_177.pt": "0c8bbe7331fcc602ce019314323f95e8b02a1e9dd588890c847e9a2dcc898015",
+    "research/original_method/ayni_karar_20261203/raw/D02.json": "0ef632fcd2df9f8591a4d86eca3b1c5d7750496b15094ac0438e697f7d795299",
+    "research/original_method/targeted_controls_20261203/controls/seed511/fixed/checkpoint_118.pt": "9d4a3794e04b52df5057db5791457d3e31171a67ba5abf7d5a1889c21f2b09df",
+    "research/original_method/ayni_karar_20261203/raw/D03.json": "61c78cb563502e57eaa2f16963081ba715527bfd8778100a7b0958e94d883747",
+    "research/original_method/targeted_controls_20261203/controls/seed512/fixed/checkpoint_59.pt": "1693b998d00234c305e0b84dd2fe874c9ffe0a77c5eb1215dc750de9d08c267a",
+    "research/original_method/ayni_karar_20261203/raw/D04.json": "ae7c554f371dfcd5184b36de6f47bab2852180d165f69fda44b2ddeff7c3ddea",
+    "research/original_method/targeted_controls_20261203/controls/seed511/fixed/checkpoint_177.pt": "0a9f1c54a573c797a5c8e1d3e666be1bb37c6fa71fbd9c177d9771aa65653746",
+    "research/original_method/ayni_karar_20261203/raw/D05.json": "543968f8f3f10827dc346e5f014418b07a2b8d81c838480c5817c3798836f16d",
+    "research/original_method/targeted_controls_20261203/controls/seed512/fixed/checkpoint_118.pt": "66b15a331c2ac7834d586a25e1f9b703a231db4aac83e771418f631adaaaacc3",
+    "research/original_method/ayni_karar_20261203/raw/D06.json": "17a3fe60aa99994ea2a7dbeec28e91ae6ee6e2c01351f350f0940468575cbde2",
+    "research/original_method/ayni_karar_20261203/raw/D07.json": "79d1e4984b9d7567f3f7f4cd911e97ee4719b9c70da04c7588035e6ad83ebbaf",
+    "research/original_method/ayni_karar_20261203/raw/D08.json": "ada4e1379a70056ae835ec7cad1de7ebaea2fa7d09f3ccea92d776655cbcce0b",
+    "research/original_method/ayni_karar_20261203/raw/D09.json": "aa512dfcff933fbe944a25ba075652739654d4fd33f283b8f44a0da852490a8d",
+    "research/original_method/ayni_karar_20261203/raw/D10.json": "bcca2255670eec3ce5649acd38d0e9cb30b37fb63df745dc03ae2185dc8ce081",
+    "research/original_method/ayni_karar_20261203/raw/D11.json": "889fa4f1d2a599b4dd2a8bedf178ac61bbe7e90bda1beeb9a8536a5e70f55da2",
+    "research/original_method/ayni_karar_20261203/raw/D12.json": "703e98f0e584c598abdfacaa0673bb5c3fd1dc06fcfee43c041fa6243908317f",
+    "research/original_method/ayni_karar_20261203/raw/D13.json": "c595105be360dc71f010c880dc93f4d72009db59f964cf2dfa61e61a011db4b6",
+    "research/original_method/ayni_karar_20261203/raw/D14.json": "9d45e96299852bd1b2b0c0ff581fcf396290a73e714d201bbadfc5dec762112b",
+    "research/original_method/ayni_karar_20261203/raw/D15.json": "88cb1c2bc92fa06bc443dfb863871c7295a74f4ac57688158a3c5b15ce54bd92",
+    "research/original_method/ayni_karar_20261203/raw/D16.json": "521f1f53f846abe3289f30fb804ed6d143ef4df794aa14e500b6cae384ab8ad9",
+    "research/original_method/ayni_karar_20261203/raw/D17.json": "17689fa9e014703bcbeb3f65fa53df7678b961b879b77261e38adfc0cace2c47",
+    "research/original_method/ayni_karar_20261203/raw/D18.json": "32ad76c20f8cfd64408b36a7ffd6a9e4a183d832959f5ee13343d263563c574a",
+    "research/cpe_stage4_20261204/panel_allocation.json": "b2494fdb50e5ae846dafd955d8c5f6543b9ca5afedf67ded6954209f9899074a",
+    "research/cpe_stage4_20261204/raw/S4D01.json": "e8ff89c0bd8cb0fb2a1543d33800085fa6f83d389b82c3c815b991442f9f535c",
+    "research/cpe_stage4_20261204/raw/S4D02.json": "7799b3ff769e70254f2cc342d2350596295f4d87deec3948bfbabf49b13959e8",
+    "research/cpe_stage4_20261204/raw/S4D03.json": "f4ce5ce203ad78fa8e724ed75ef4181e5afdc16f25246e5be5d183576ad5ec68",
+    "research/cpe_stage4_20261204/raw/S4D04.json": "bccae74723db267433e01bac9db7808810d765c97005af118696f74673f4d8fe",
+    "research/cpe_stage4_20261204/raw/S4D05.json": "7aefe4752003f4a1101347911eb18ca8b05f5a1a0ab9237f1071c013f75c7fca",
+    "research/cpe_stage4_20261204/raw/S4D06.json": "a94df94259d404871c6726a65d9a0852b7c289b825dc3a79aeedf3d21cfc4f66",
+    "research/original_method/targeted_controls_20261203/allocation.json": "1159a0a5a42bb0c5cc3c657e18b9a3454fa68245e36a43fb2665a52a9a42fc13",
+    "results/iwildcam_pilot/pool/pool.csv": "767aeac9c0035918d52a51f572892aeb88d6a27e87eeebe37c0b138369f9867c",
+    "research/cpe_stage5_1_20261205/live/PROTOCOL.md": "aa7808a6310b9dcfa09870b391f006c96eb6371275b4bdb95b00552a19dd8a27",
+    "research/cpe_stage5_1_20261205/live/timing.json": "3a93b878c7df49843605d5c8485eafcb64daa8491a10ad68dbf82fd1615d7f59",
+    "research/cpe_stage5_1_20261205/live/pairs.json": "d7f8860b7c725a20be411ad9afc957c47474addd7db0cbd0060fec5c14cd3ef0",
+    "cpe/__init__.py": "58e1a81904579997f2cb5f1f344a648ffcedcf88d257ba5ee9df4072224aa323",
+    "cpe/__main__.py": "46f1753503a97c8c0635097fd239591b760b0f482bfec02dd090c4c9f08f9b62",
+    "cpe/archive.py": "11d705ae7c56ea5888af61ab767228948b475aa30b8a97375820b0eae46e1aa4",
+    "cpe/export.py": "69ac3b6fd47915124eee0de8a459c0654f3c2a84ff4e659b5a90d2bd5f163e7a",
+    "cpe/metrics.py": "5d562af806c091acfe9193f92fb240bac7af26d77b2045556d5c3743fe058bad",
+    "cpe/torch_state.py": "57aefd23dce72e8d24f0e4e1b4f3bbfb6a96b1e8356a87bdc8caee82530b5160",
+    "cpe/workflow.py": "abc34ae4b3410dd397f0e5ed0583197593386617521611a6b94ee9c8b54344f5",
+    "tests/test_cpe_archive.py": "86233d3ffc118a0e717ae94732d405ad72709e8716939c1fa1e31779da713500",
+    "tests/test_cpe_export.py": "b50280d828b98fe06981e33a164c38f7c94e32586f54929beb09ecbeac4c52cd",
+    "tests/test_cpe_metric_selection.py": "fb98f8fb4a030e86bd4073e740ba7cc37ee98bb2d80d165415f1a2cb1d738411",
+    "tests/test_cpe_metrics.py": "bb2231cdbc20e2a37fe0c18bc27b35f83e74b83b0884adb4c696aaaf45d15c40",
+    "tests/test_cpe_workflow.py": "f4f2d59a47b5a34abb0024057b1d1266706bc8fb88c3e9cbf0762da41e8ce60d",
+    "research/cpe_stage4_20261204/run_backend.py": "7e1e099aed804e04a057ded45d16e844505d523e1b97885e3b59d24a12474951",
+    "research/cpe_stage4_20261204/test_release.py": "6152fc432421afc4ba4541bdbb927934ecb646df9c5d3619f674a6f3f54ec211",
+    "research/cpe_stage5_1_20261205/live/paired_worker.py": "f11cfbaf9a5c5fbd6dec5bffc1af8a3607b4718fb590dc1cf707487fe3abbf44",
+    "research/cpe_stage5_1_20261205/live/compare_pair.py": "6af42e1afdcea527e423cb07b3294f67cf579ebe755e1d3f8fafa042dfb8839e",
+    "research/cpe_stage5_1_20261205/archive_equivalence.py": "a5cf0a0f5bbcdb40aaf5aff4894d32965ec5a10bee34d1a9c1bb65ee3a971340"
+  },
+  "release_baseline": {
+    "official_cpe": 33,
+    "stage4_release": 3,
+    "golden_cells": 874,
+    "golden_atol": 1e-12
+  },
+  "wall_budget_seconds": 1800,
+  "shutdown_reserve_seconds": 30,
+  "pair_start_min_remaining_seconds": 120,
+  "arm_start_min_remaining_seconds": 75,
+  "horizon_case_start_min_remaining_seconds": 180,
+  "absolute_near_tie": 4e-05,
+  "sensitivity_near_zero": 0.001,
+  "tolerances": {
+    "ce_atol": 2e-05,
+    "ce_rtol": 2e-05,
+    "endpoint_atol": 2e-05,
+    "gain_atol": 2e-05,
+    "regret_or_gap_atol": 4e-05,
+    "fixed_archive_atol": 1e-12
+  },
+  "metrics_F": [
+    "L_full",
+    "G_rule"
+  ],
+  "metrics_R": [
+    "G_rule"
+  ]
+}

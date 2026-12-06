@@ -1,0 +1,29 @@
+{
+  "device": "cuda:0",
+  "seed": 42,
+  "sample_count": 16,
+  "batch_size": 16,
+  "warmup_iterations": 2,
+  "repetitions": 5,
+  "input_shape": [
+    3,
+    224,
+    224
+  ],
+  "num_classes": 365,
+  "embedding_dim": 512,
+  "neighbors": 5,
+  "max_wall_seconds": 120,
+  "max_tensor_bytes": 268435456,
+  "model": "resnet18",
+  "num_workers": 0,
+  "precision": "float32",
+  "workloads": [
+    "training",
+    "forward",
+    "backward",
+    "per_example_gradients",
+    "embedding",
+    "memory"
+  ]
+}

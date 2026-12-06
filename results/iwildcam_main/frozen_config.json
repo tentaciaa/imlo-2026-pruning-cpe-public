@@ -1,0 +1,107 @@
+{
+  "runs": [
+    {
+      "arm": "full",
+      "seed": 302,
+      "selection_seed": 402,
+      "estimated_minutes": 94.3
+    },
+    {
+      "arm": "random25",
+      "seed": 302,
+      "selection_seed": 402,
+      "estimated_minutes": 73.1
+    },
+    {
+      "arm": "orderdp25",
+      "seed": 302,
+      "selection_seed": 402,
+      "estimated_minutes": 74.1
+    },
+    {
+      "arm": "orderdp25",
+      "seed": 303,
+      "selection_seed": 403,
+      "estimated_minutes": 74.1
+    },
+    {
+      "arm": "random25",
+      "seed": 303,
+      "selection_seed": 403,
+      "estimated_minutes": 73.1
+    },
+    {
+      "arm": "full",
+      "seed": 303,
+      "selection_seed": 403,
+      "estimated_minutes": 94.3
+    },
+    {
+      "arm": "random50",
+      "seed": 302,
+      "selection_seed": 402,
+      "estimated_minutes": 51.9
+    },
+    {
+      "arm": "orderdp50",
+      "seed": 302,
+      "selection_seed": 402,
+      "estimated_minutes": 52.9
+    },
+    {
+      "arm": "orderdp50",
+      "seed": 303,
+      "selection_seed": 403,
+      "estimated_minutes": 52.9
+    },
+    {
+      "arm": "random50",
+      "seed": 303,
+      "selection_seed": 403,
+      "estimated_minutes": 51.9
+    },
+    {
+      "arm": "infobatch50",
+      "seed": 302,
+      "selection_seed": 402,
+      "estimated_minutes": 80.2
+    },
+    {
+      "arm": "infobatch50",
+      "seed": 303,
+      "selection_seed": 403,
+      "estimated_minutes": 80.2
+    },
+    {
+      "arm": "repb40",
+      "seed": 303,
+      "selection_seed": 403,
+      "estimated_minutes": 79.6
+    },
+    {
+      "arm": "repb40",
+      "seed": 302,
+      "selection_seed": 402,
+      "estimated_minutes": 79.6
+    }
+  ],
+  "n_train": 129809,
+  "n_val": 14961,
+  "n_id_val": 7314,
+  "outputs": 182,
+  "resolution": 128,
+  "architecture": "resnet18",
+  "precision": "float32",
+  "backend": "mps",
+  "batch": 128,
+  "epochs": 10,
+  "max_seconds": 86400,
+  "cooperative_seconds": 120,
+  "disk_guard_bytes": 10737418240,
+  "model_initialization": "scratch",
+  "lr": 0.1,
+  "momentum": 0.9,
+  "weight_decay": 0.0005,
+  "workers": 0,
+  "cpu_threads": 4
+}

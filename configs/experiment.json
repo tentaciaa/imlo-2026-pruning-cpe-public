@@ -1,0 +1,20 @@
+{
+  "experiment_id": "cifar100-infrastructure-example",
+  "dataset": {
+    "name": "cifar100", "root": "data", "manifest": "data/manifests/cifar100.json",
+    "train_split": "train", "validation_split": "tuning_validation", "test_split": "test",
+    "validation_size": 5000, "selection_validation_size": 0, "eligible_train_size": null,
+    "num_workers": 0, "pin_memory": false
+  },
+  "model": {"architecture": "resnet18", "num_classes": 100, "input_resolution": 32, "initialization": "scratch", "weights": null},
+  "training": {"method": "full_dataset", "batch_size": 64, "precision": "float32", "early_stopping_patience": null, "sample_observations": []},
+  "scoring": {"method": "none", "options": {}},
+  "selection": {"method": "full_dataset", "pruning_ratio": 0.0, "options": {}},
+  "optimizer": {"name": "sgd", "learning_rate": 0.1, "momentum": 0.9, "weight_decay": 0.0005},
+  "scheduler": {"name": "none", "unit": "epoch"},
+  "budget": {"regime": "fixed_epochs", "epochs": 1, "optimizer_steps": null, "wall_seconds": 300, "estimated_flops": null},
+  "seeds": {"split": 101, "selection": 401, "initialization": [301, 302, 303], "training": [301, 302, 303]},
+  "device": "mps",
+  "evaluation": {"metrics": ["top1", "top5", "macro_precision", "macro_recall", "macro_f1", "cross_entropy", "per_class_accuracy", "confusion_matrix"], "final_test_only": true},
+  "results_root": "results"
+}

@@ -1,0 +1,10 @@
+# Direct dependency pins, not a fully resolved transitive lock.
+# Install after linux-cuda.txt in a fresh Linux-only virtual environment.
+--index-url https://pypi.org/simple
+--only-binary=:all:
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.2.3
+matplotlib==3.10.3
+pillow==11.2.1
+pytest==8.3.5

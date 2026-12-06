@@ -1,0 +1,94 @@
+{
+  "status": "completed",
+  "unix": 1796279552.264128,
+  "runs": [
+    {
+      "arm": "full",
+      "seed": 302,
+      "status": "completed",
+      "attempt_seconds": 4876.759512901306
+    },
+    {
+      "arm": "random25",
+      "seed": 302,
+      "status": "completed",
+      "attempt_seconds": 3769.9955892562866
+    },
+    {
+      "arm": "orderdp25",
+      "seed": 302,
+      "status": "completed",
+      "attempt_seconds": 3724.3091547489166
+    },
+    {
+      "arm": "orderdp25",
+      "seed": 303,
+      "status": "completed",
+      "attempt_seconds": 3595.2305080890656
+    },
+    {
+      "arm": "random25",
+      "seed": 303,
+      "status": "completed",
+      "attempt_seconds": 3465.978319168091
+    },
+    {
+      "arm": "full",
+      "seed": 303,
+      "status": "completed",
+      "attempt_seconds": 4700.709239959717
+    },
+    {
+      "arm": "random50",
+      "seed": 302,
+      "status": "completed",
+      "attempt_seconds": 2377.6900551319122
+    },
+    {
+      "arm": "orderdp50",
+      "seed": 302,
+      "status": "completed",
+      "attempt_seconds": 2441.609364271164
+    },
+    {
+      "arm": "orderdp50",
+      "seed": 303,
+      "status": "completed",
+      "attempt_seconds": 2427.6105287075043
+    },
+    {
+      "arm": "random50",
+      "seed": 303,
+      "status": "completed",
+      "attempt_seconds": 2378.0536699295044
+    },
+    {
+      "arm": "infobatch50",
+      "seed": 302,
+      "status": "completed",
+      "attempt_seconds": 3862.0206820964813
+    },
+    {
+      "arm": "infobatch50",
+      "seed": 303,
+      "status": "completed",
+      "attempt_seconds": 3825.4007301330566
+    },
+    {
+      "arm": "repb40",
+      "seed": 303,
+      "status": "completed",
+      "attempt_seconds": 3852.1943600177765
+    },
+    {
+      "arm": "repb40",
+      "seed": 302,
+      "status": "completed",
+      "attempt_seconds": 3820.3941221237183
+    }
+  ],
+  "elapsed_seconds": 49118.05886006355,
+  "remaining_seconds": 37281.94113898277,
+  "estimate_remaining_work_seconds": 0,
+  "supervisor_pid": 5322
+}

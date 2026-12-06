@@ -1,0 +1,30 @@
+{
+  "device": "mps",
+  "seed": 42,
+  "sample_count": 32,
+  "batch_size": 8,
+  "warmup_iterations": 1,
+  "repetitions": 3,
+  "input_shape": [
+    3,
+    224,
+    224
+  ],
+  "num_classes": 182,
+  "embedding_dim": 64,
+  "neighbors": 5,
+  "max_wall_seconds": 60,
+  "max_tensor_bytes": 268435456,
+  "model": "resnet18",
+  "num_workers": 0,
+  "workloads": [
+    "dataloader",
+    "forward",
+    "embedding"
+  ],
+  "dataset": {
+    "name": "iwildcam",
+    "root": "data/iwildcam-wilds-v2",
+    "split": "train"
+  }
+}

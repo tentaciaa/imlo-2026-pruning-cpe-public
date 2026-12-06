@@ -1,0 +1,88 @@
+{
+  "experiment_id": "iwildcam-orderdp-example",
+  "dataset": {
+    "name": "iwildcam",
+    "root": "data/iwildcam-wilds-v2",
+    "manifest": "data/manifests/iwildcam.json",
+    "train_split": "train",
+    "validation_split": "tuning_validation",
+    "test_split": "test",
+    "validation_size": null,
+    "selection_validation_size": 0,
+    "eligible_train_size": null,
+    "num_workers": 0,
+    "pin_memory": false
+  },
+  "model": {
+    "architecture": "resnet18",
+    "num_classes": 182,
+    "input_resolution": 224,
+    "initialization": "scratch",
+    "weights": null
+  },
+  "training": {
+    "method": "dynamic",
+    "batch_size": 16,
+    "precision": "float32",
+    "early_stopping_patience": null,
+    "sample_observations": []
+  },
+  "scoring": {
+    "method": "none",
+    "options": {}
+  },
+  "selection": {
+    "method": "orderdp",
+    "pruning_ratio": 0.5,
+    "options": {
+      "random_len_ratio": 0.8,
+      "top_q_ratio": 0.625
+    }
+  },
+  "optimizer": {
+    "name": "sgd",
+    "learning_rate": 0.1,
+    "momentum": 0.9,
+    "weight_decay": 0.0005
+  },
+  "scheduler": {
+    "name": "none",
+    "unit": "epoch"
+  },
+  "budget": {
+    "regime": "fixed_epochs",
+    "epochs": 30,
+    "optimizer_steps": null,
+    "wall_seconds": 300,
+    "estimated_flops": null
+  },
+  "seeds": {
+    "split": 101,
+    "selection": 401,
+    "initialization": [
+      301
+    ],
+    "training": [
+      301
+    ]
+  },
+  "device": "mps",
+  "evaluation": {
+    "metrics": [
+      "top1",
+      "top5",
+      "macro_precision",
+      "macro_recall",
+      "macro_f1",
+      "cross_entropy",
+      "per_class_accuracy",
+      "confusion_matrix",
+      "macro_f1_observed_union",
+      "per_class_precision",
+      "per_class_recall",
+      "per_class_f1"
+    ],
+    "final_test_only": true
+  },
+  "results_root": "results"
+}

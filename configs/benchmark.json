@@ -1,0 +1,17 @@
+{
+  "device": "mps",
+  "seed": 42,
+  "sample_count": 32,
+  "batch_size": 8,
+  "warmup_iterations": 1,
+  "repetitions": 3,
+  "input_shape": [3, 32, 32],
+  "num_classes": 100,
+  "embedding_dim": 64,
+  "neighbors": 5,
+  "max_wall_seconds": 60,
+  "max_tensor_bytes": 268435456,
+  "model": "lightweight_cnn",
+  "num_workers": 0,
+  "workloads": ["training", "forward", "backward", "per_example_gradients", "embedding", "dataloader", "memory", "pairwise_similarity", "neighbor_search", "selection"]
+}
